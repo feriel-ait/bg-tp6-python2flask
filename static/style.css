@@ -1,0 +1,120 @@
+/* Style général */
+body {
+    font-family: Arial, sans-serif;
+    background-color: white;
+    margin: 30px;
+}
+
+/* Conteneur */
+.container {
+    width: 100%;
+    margin: auto;
+}
+
+/* Grand titre */
+h1 {
+    font-size: 40px;
+    font-weight: bold;
+    margin-bottom: 25px;
+    color: black;
+}
+
+/* Formulaire d'ajout */
+.form-add {
+    display: flex;
+    align-items: center;
+    gap: 5px;
+    padding: 10px;
+    border: 1px solid #ddd;
+    margin-bottom: 0;
+}
+
+.form-add label {
+    font-size: 14px;
+    font-weight: bold;
+}
+
+.form-add input {
+    width: 180px;
+    height: 27px;
+    box-sizing: border-box;
+}
+
+/* Tableau */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 14px;
+}
+
+th {
+    background-color: #0789b5;
+    color: white;
+    padding: 10px;
+    border: 1px solid #ddd;
+    text-align: center;
+}
+
+td {
+    padding: 10px;
+    border: 1px solid #ddd;
+    text-align: left;
+}
+
+td:first-child,
+td:last-child {
+    text-align: center;
+}
+
+/* Cases à cocher */
+input[type="checkbox"] {
+    cursor: pointer;
+}
+
+/* Résumé */
+.resume {
+    display: flex;
+    justify-content: space-between;
+    background-color: #eee;
+    border: 1px solid #ddd;
+    padding: 10px;
+    font-size: 14px;
+    color: #555;
+}
+
+/* Boutons */
+button {
+    border: none;
+    padding: 9px 12px;
+    color: white;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+/* Ajouter */
+.btn-add {
+    background-color: #159b32;
+}
+
+/* Supprimer */
+.btn-delete {
+    background-color: #d71920;
+}
+
+/* Console Tableau */
+.btn-json {
+    background-color: #c99a00;
+}
+
+/* Alignement des boutons */
+.actions {
+    display: flex;
+    justify-content: flex-end;
+    gap: 8px;
+    margin-top: 15px;
+}
+
+/* Survol */
+button:hover {
+    opacity: 0.8;
+}

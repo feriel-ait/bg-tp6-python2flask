@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Gestion des personnes</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+
+<body>
+
+    <div class="container">
+
+        
+
+        <!-- Formulaire d'ajout -->
+        <form action="/addPerson" method="POST" class="form-add">
+
+            <label>Nom:</label>
+            <input type="text" name="nom" required>
+
+            <label>Prénom:</label>
+            <input type="text" name="prenom" required>
+
+            <label>Points:</label>
+            <input type="number" name="points" required>
+
+            <button type="submit" class="btn-add">Ajouter</button>
+
+        </form>
+
+        <!-- Tableau des personnes -->
+        <form action="/deletePerson" method="POST">
+
+            <table>
+
+                <thead>
+                    <tr>
+                        <th>N°</th>
+                        <th>Nom</th>
+                        <th>Prénom</th>
+                        <th>Points</th>
+                        <th>Select</th>
+                    </tr>
+                </thead>
+
+                <tbody>
+
+                    {% for personne in persons %}
+                    <tr>
+                        <td>{{ loop.index }}</td>
+                        <td>{{ personne.nom }}</td>
+                        <td>{{ personne.prenom }}</td>
+                        <td>{{ personne.points }}</td>
+                        <td>
+                            <input type="checkbox" name="ids" value="{{ loop.index0 }}">
+                        </td>
+                    </tr>
+                    {% endfor %}
+
+                </tbody>
+
+            </table>
+
+            <!-- Résumé -->
+            <div class="resume">
+                <span>{{ lignes }} ligne(s)</span>
+                <span>Total point(s)= {{ points }}</span>
+            </div>
+
+            <!-- Boutons -->
+            <div class="actions">
+
+                <a href="/dataJson">
+                    <button type="button" class="btn-json">
+                        Console Tableau
+                    </button>
+                </a>
+
+                <button type="submit" class="btn-delete">
+                    Supprimer
+                </button>
+
+            </div>
+
+        </form>
+
+    </div>
+
+</body>
+</html>
